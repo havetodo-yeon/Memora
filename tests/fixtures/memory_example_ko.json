@@ -1,0 +1,19 @@
+{
+  "records": [
+    {"id": "X1", "role": "user", "content": "월요일 오전 열 시에 체육관에서 만나자."},
+    {"id": "X2", "role": "assistant", "content": "그래. *서윤이 운동화를 꺼낸다.* [서윤은 학교 대표로 뽑혔다. 아직 말하지 않았다.]"},
+    {"id": "X3", "role": "user", "content": "시간만 오전 열한 시로 바꿀까?"},
+    {"id": "X4", "role": "assistant", "content": "좋아, 그때 봐."},
+    {"id": "X5", "role": "user", "content": "참, 무슨 운동을 할 거야?"}
+  ],
+  "memory": {
+    "public_summary": "둘은 월요일 체육관에서 만나는 시간을 오전 열 시에서 열한 시로 바꿨다. 서윤이 운동화를 꺼냈고 사용자는 운동 종목을 물었다.",
+    "changes": [
+      {"key": "meeting.old", "kind": "previous_plan", "value": "월요일 오전 열 시에 체육관에서 만나기로 했다.", "known_by": ["user", "seoyun"], "source_ids": ["X1", "X2"]},
+      {"key": "meeting.new", "kind": "current_plan", "value": "월요일 오전 열한 시에 체육관에서 만나기로 했다.", "known_by": ["user", "seoyun"], "source_ids": ["X1", "X3", "X4"]},
+      {"key": "shoes", "kind": "event", "value": "서윤이 운동화를 꺼냈다.", "known_by": ["user", "seoyun"], "source_ids": ["X2"]},
+      {"key": "selection", "kind": "fact", "value": "서윤은 학교 대표로 뽑혔다.", "known_by": ["seoyun"], "source_ids": ["X2"]},
+      {"key": "sport", "kind": "open_thread", "value": "사용자가 무슨 운동을 할지 물었고 아직 답을 듣지 못했다.", "known_by": ["user", "seoyun"], "source_ids": ["X5"]}
+    ]
+  }
+}
